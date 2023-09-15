@@ -37,7 +37,7 @@ Project_List
 
 > 16 [day_calculator](https://github.com/mdshahadothosen2001/Project-List/wiki/_day_calculator)
 
-> 17 [name_picker](https://github.com/mdshahadothosen2001/Project-List/_name_picker)
+> 17 [name_picker](https://github.com/mdshahadothosen2001/Project-List/wiki/_name_picker)
 
 > 18 [proxy_user_model](https://github.com/mdshahadothosen2001/Project-List/wiki/_proxy_user_model)
 
