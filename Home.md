@@ -47,4 +47,4 @@ Project_List
 
 > 21 [job_picker](https://github.com/mdshahadothosen2001/Project-List/wiki/_job_picker)
 
-> 21 [sorting_algorithm](https://github.com/mdshahadothosen2001/Project-List/wiki/_sorting_algorithm)
+> 22 [sorting_algorithm](https://github.com/mdshahadothosen2001/Project-List/wiki/_sorting_algorithm)
