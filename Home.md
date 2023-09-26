@@ -46,3 +46,5 @@ Project_List
 > 20 [Travelian](https://github.com/mdshahadothosen2001/Project-List/wiki/_travelian)
 
 > 21 [job_picker](https://github.com/mdshahadothosen2001/Project-List/wiki/_job_picker)
+
+> 21 [sorting_algorithm](https://github.com/mdshahadothosen2001/Project-List/wiki/_sorting_algorithm)
